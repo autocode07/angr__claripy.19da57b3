@@ -1200,6 +1200,8 @@ class BackendZ3(Backend):
 
     @staticmethod
     @condom
+    @staticmethod
+    @condom
     def _op_raw_ULE(a, b):
         return z3.BoolRef(z3.Z3_mk_bvule(a.ctx_ref(), a.as_ast(), b.as_ast()), a.ctx)
 
