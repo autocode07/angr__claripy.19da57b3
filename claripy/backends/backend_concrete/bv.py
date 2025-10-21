@@ -37,7 +37,7 @@ def normalize_types(f):
         if _d._DEBUG and hasattr(o, "__module__") and o.__module__ == "z3":
             raise ValueError("this should no longer happen")
         if isinstance(o, numbers.Number):
-            o = BVV(o, self.bits)
+            pass
         if isinstance(self, numbers.Number):
             self = BVV(self, self.bits)
 
